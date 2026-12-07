@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terra Atelier — дизайн интерьеров</title>
+  <meta name="description" content="Авторские интерьеры квартир и частных домов: лофт, барокко, японский стиль. Замеры, планировка, надзор.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="logo" href="#top">Terra Atelier</a>
+    <nav aria-label="Основное меню">
+      <a href="#styles">Стили</a>
+      <a href="#project">Проект</a>
+      <a href="#process">Как работаем</a>
+      <a href="#pricing">Стоимость</a>
+      <a href="#materials">Материалы</a>
+      <a href="#configurator">Соберите интерьер</a>
+    </nav>
+    <a class="btn btn-brass" href="#contact">Консультация</a>
+  </header>
+
+  <main id="top">
+
+    <!-- Главный экран: фото images/hero.jpg + карта глубины images/hero-depth.jpg, эффект в hero3d.js -->
+    <section class="hero ph">
+      <div class="hero-3d" aria-hidden="true"></div>
+      <div class="hero-text glass">
+        <h1>Дом, который держит тепло и свет</h1>
+        <p>Авторские интерьеры квартир и частных домов. От планировки до последней лампы.</p>
+        <div class="actions">
+          <a class="btn btn-brass" href="#project">Смотреть проект</a>
+          <a class="btn btn-ghost" href="#contact">Обсудить проект</a>
+        </div>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>10 лет</dt><dd>в профессии</dd></div>
+        <div><dt>60+</dt><dd>реализованных проектов</dd></div>
+        <div><dt>8 городов</dt><dd>география объектов</dd></div>
+      </dl>
+    </section>
+
+    <!-- Стили. Фото: images/style-loft.jpg, style-baroque.jpg, style-japandi.jpg -->
+    <section id="styles" class="section">
+      <div class="section-head">
+        <h2>Работаем в любом стиле и умеем собирать палитру</h2>
+        <p>Выберите направление, и увидите, из каких цветов и материалов оно складывается.</p>
+      </div>
+      <div class="styles" data-tabs>
+        <div class="tablist" role="tablist" aria-label="Стили интерьера">
+          <button role="tab" id="t-loft" aria-controls="p-loft">Лофт</button>
+          <button role="tab" id="t-baroque" aria-controls="p-baroque">Барокко</button>
+          <button role="tab" id="t-japandi" aria-controls="p-japandi">Японский</button>
+        </div>
+        <article role="tabpanel" id="p-loft" class="style-panel loft" aria-labelledby="t-loft">
+          <div class="ph" style="--img:url(images/style-loft.jpg)"></div>
+          <div class="style-info">
+            <h3>Лофт</h3>
+            <p>Кирпич, тёмный металл и бетон, смягчённые тёплым деревом и мягким светом. Много воздуха и высота.</p>
+            <ul class="chips">
+              <li style="--c:#2b2b2d">Графит</li><li style="--c:#8a4b38">Кирпич</li><li style="--c:#7b8087">Сталь</li><li style="--c:#a9794b">Дуб</li>
+            </ul>
+          </div>
+        </article>
+        <article role="tabpanel" id="p-baroque" class="style-panel baroque" aria-labelledby="t-baroque" hidden>
+          <div class="ph" style="--img:url(images/style-baroque.jpg)"></div>
+          <div class="style-info">
+            <h3>Барокко</h3>
+            <p>Лепнина, симметрия и тёплое золото на спокойных молочных и сливовых оттенках. Роскошь без перегруза.</p>
+            <ul class="chips">
+              <li style="--c:#efe3cf">Слоновая кость</li><li style="--c:#c8a45c">Золото</li><li style="--c:#5a2b3c">Слива</li><li style="--c:#2f4a3f">Изумруд</li>
+            </ul>
+          </div>
+        </article>
+        <article role="tabpanel" id="p-japandi" class="style-panel japandi" aria-labelledby="t-japandi" hidden>
+          <div class="ph" style="--img:url(images/style-japandi.jpg)"></div>
+          <div class="style-info">
+            <h3>Японский стиль</h3>
+            <p>Светлое дерево, натуральные ткани и чистые линии. Тишина, порядок и ничего лишнего.</p>
+            <ul class="chips">
+              <li style="--c:#d9c7a8">Песок</li><li style="--c:#b08a5b">Светлый дуб</li><li style="--c:#6b6b4a">Мох</li><li style="--c:#2c2a26">Уголь</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Один проект по комнатам. Фото: images/room-living.jpg, room-kitchen.jpg, room-bedroom.jpg, room-loggia.jpg -->
+    <section id="project" class="section">
+      <div class="section-head">
+        <h2>Резиденция «Умбра»: пройдитесь по комнатам</h2>
+        <p>Дом для семьи из четырёх человек. Тёплый камень, тёмный орех и скрытая подсветка собирают пространство в единое целое.</p>
+      </div>
+      <div class="rooms" data-tabs>
+        <div class="tablist" role="tablist" aria-label="Комнаты проекта">
+          <button role="tab" id="t-living" aria-controls="p-living">Гостиная</button>
+          <button role="tab" id="t-kitchen" aria-controls="p-kitchen">Кухня</button>
+          <button role="tab" id="t-bedroom" aria-controls="p-bedroom">Спальня</button>
+          <button role="tab" id="t-loggia" aria-controls="p-loggia">Лоджия</button>
+        </div>
+        <figure role="tabpanel" id="p-living" aria-labelledby="t-living"><div class="ph" style="--img:url(images/room-living.jpg)"></div><figcaption>Гостиная: травертин, орех и мягкая подсветка ниш.</figcaption></figure>
+        <figure role="tabpanel" id="p-kitchen" aria-labelledby="t-kitchen" hidden><div class="ph" style="--img:url(images/room-kitchen.jpg)"></div><figcaption>Кухня-остров с каменной столешницей и видом на реку.</figcaption></figure>
+        <figure role="tabpanel" id="p-bedroom" aria-labelledby="t-bedroom" hidden><div class="ph" style="--img:url(images/room-bedroom.jpg)"></div><figcaption>Спальня на антресоли под светлой реечной обшивкой.</figcaption></figure>
+        <figure role="tabpanel" id="p-loggia" aria-labelledby="t-loggia" hidden><div class="ph" style="--img:url(images/room-loggia.jpg)"></div><figcaption>Лоджия, превращённая в зону отдыха с панорамным остеклением.</figcaption></figure>
+        <dl class="facts">
+          <div><dt>Площадь</dt><dd>240 м²</dd></div>
+          <div><dt>Срок</dt><dd>14 месяцев</dd></div>
+          <div><dt>Объём работ</dt><dd>Проект и надзор</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Как работаем: чертёж и этапы -->
+    <section id="process" class="section">
+      <div class="section-head">
+        <h2>Как мы работаем: от замеров до заселения</h2>
+        <p>Шесть понятных этапов. На каждом вы знаете, что получите, когда и что нужно от вас.</p>
+      </div>
+      <div class="process">
+        <div class="process-side">
+          <figure class="plan" aria-label="Пример плана квартиры с размерами">
+          <svg viewBox="0 0 480 360" role="img" aria-labelledby="plan-title">
+            <title id="plan-title">План квартиры с размерами в миллиметрах</title>
+            <g fill="none" stroke="#efd9b0" stroke-width="1.2" stroke-linecap="square">
+              <path d="M60 50H420V300H60Z" stroke-width="4"/>
+              <path d="M60 170H230M230 50V250M230 250H300M300 190H420" stroke-width="3"/>
+              <path d="M130 170a28 28 0 0 1 28 -28" stroke-width="1"/>
+              <path d="M230 205a26 26 0 0 0 26 26" stroke-width="1"/>
+              <path d="M60 30H420M60 24V36M420 24V36" opacity=".7"/>
+              <path d="M450 50V300M444 50H456M444 300H456" opacity=".7"/>
+              <path d="M60 320H230M60 314V326M230 314V326" opacity=".7"/>
+            </g>
+            <g fill="#efd9b0" font-family="Jost, sans-serif" font-size="12" text-anchor="middle">
+              <text x="240" y="22">7 420</text>
+              <text x="145" y="342">3 870</text>
+              <text x="470" y="180" transform="rotate(90 470 180)">5 160</text>
+              <text x="145" y="115" fill-opacity=".7">Спальня</text>
+              <text x="145" y="235" fill-opacity=".7">Кабинет</text>
+              <text x="325" y="125" fill-opacity=".7">Гостиная</text>
+              <text x="360" y="250" fill-opacity=".7">Кухня</text>
+            </g>
+          </svg>
+        </figure>
+          <p class="process-total"><b>4–6 месяцев</b> от первой встречи до заезда в квартиру 70–90 м²</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <span>1</span>
+            <div>
+              <h3>Знакомство и бриф</h3>
+              <p>Встреча или созвон, анкета о привычках семьи: кто как живёт, что любит, что раздражает. Обсуждаем бюджет и сроки.</p>
+              <ul class="meta"><li>1–2 дня</li><li>Вы получаете: договор и смету по этапам</li><li class="free">Бесплатно</li></ul>
+            </div>
+          </li>
+          <li>
+            <span>2</span>
+            <div>
+              <h3>Замеры</h3>
+              <p>Приезжаем на объект, фиксируем размеры, высоты потолков, окна, инженерные точки. Фотографируем всё, что важно для проекта.</p>
+              <ul class="meta"><li>1 день</li><li>Вы получаете: обмерный план</li></ul>
+            </div>
+          </li>
+          <li>
+            <span>3</span>
+            <div>
+              <h3>Планировка и концепция</h3>
+              <p>Два варианта планировки, стиль, палитра и материалы. Показываем коллажи и 3D-визуализации главных комнат, правим, пока вам не понравится.</p>
+              <ul class="meta"><li>2–3 недели</li><li>Вы получаете: утверждённую концепцию и 3D-картинки</li></ul>
+            </div>
+          </li>
+          <li>
+            <span>4</span>
+            <div>
+              <h3>Рабочий проект</h3>
+              <p>Чертежи для строителей: перегородки, электрика и свет, сантехника, развёртки стен, узлы. Ведомости материалов без сюрпризов в смете.</p>
+              <ul class="meta"><li>4–6 недель</li><li>Вы получаете: полный альбом чертежей</li></ul>
+            </div>
+          </li>
+          <li>
+            <span>5</span>
+            <div>
+              <h3>Комплектация</h3>
+              <p>Подбираем мебель, свет, плитку и сантехнику, проверяем размеры и сроки доставки. Все варианты вы видите в одной таблице с ценами.</p>
+              <ul class="meta"><li>по ходу ремонта</li><li>Вы получаете: список закупок со ссылками</li></ul>
+            </div>
+          </li>
+          <li>
+            <span>6</span>
+            <div>
+              <h3>Авторский надзор</h3>
+              <p>Раз в неделю бываем на объекте, проверяем работу подрядчиков, решаем вопросы на месте. В конце помогаем с декором и расстановкой.</p>
+              <ul class="meta"><li>до дня заезда</li><li>Вы получаете: интерьер, как на визуализации</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Стоимость. Цены условные: замените на свои. -->
+    <section id="pricing" class="section">
+      <div class="section-head">
+        <h2>Стоимость: считаем по метражу</h2>
+        <p>Цена зависит от площади и состава работ. Передвиньте ползунок и посмотрите ориентир для вашей квартиры.</p>
+      </div>
+      <div class="calc glass">
+        <label for="area">Площадь квартиры: <output id="area-out" for="area">72 м²</output></label>
+        <input id="area" type="range" min="30" max="200" step="1" value="72">
+      </div>
+      <div class="plans">
+        <article class="plan-card">
+          <h3>Концепция</h3>
+          <p class="rate">от 1 800 ₽ за м²</p>
+          <p class="sum"><span data-rate="1800">129 600</span> ₽</p>
+          <ul><li>Замеры и два варианта планировки</li><li>Стиль, палитра, подбор материалов</li><li>3D-визуализации ключевых комнат</li></ul>
+          <p class="term">Срок: 3–4 недели</p>
+        </article>
+        <article class="plan-card plan-main">
+          <span class="badge">Выбирают чаще всего</span>
+          <h3>Полный проект</h3>
+          <p class="rate">от 3 600 ₽ за м²</p>
+          <p class="sum"><span data-rate="3600">259 200</span> ₽</p>
+          <ul><li>Всё из пакета «Концепция»</li><li>Рабочие чертежи и ведомости</li><li>Комплектация: мебель, свет, отделка</li></ul>
+          <p class="term">Срок: 7–10 недель</p>
+        </article>
+        <article class="plan-card">
+          <h3>Под ключ</h3>
+          <p class="rate">от 5 400 ₽ за м²</p>
+          <p class="sum"><span data-rate="5400">388 800</span> ₽</p>
+          <ul><li>Всё из пакета «Полный проект»</li><li>Авторский надзор до заезда</li><li>Расстановка мебели и декор</li></ul>
+          <p class="term">Срок: до заезда</p>
+        </article>
+      </div>
+      <p class="price-note">Цены ориентировочные и не являются публичной офертой. Точную стоимость назовём после замеров. Ремонт и мебель оплачиваются отдельно.</p>
+    </section>
+
+    <!-- Материалы -->
+    <section id="materials" class="section light">
+      <div class="section-head">
+        <h2>Каждый проект начинается с материалов</h2>
+        <p>Подбираем фактуры вживую и собираем из них палитру дома до первой визуализации.</p>
+      </div>
+      <ul class="swatches">
+        <li class="wood"><span>Орех</span></li>
+        <li class="boucle"><span>Букле</span></li>
+        <li class="stone"><span>Травертин</span></li>
+        <li class="brass"><span>Латунь</span></li>
+        <li class="leather"><span>Кожа</span></li>
+      </ul>
+    </section>
+
+    <!-- 3D-конфигуратор: код в configurator.js -->
+    <section id="configurator" class="section">
+      <div class="section-head">
+        <h2>Соберите интерьер</h2>
+        <p>Выберите обои, пол, диван и цвета, и покрутите комнату мышью. Так вы видите, как будет выглядеть интерьер, ещё до начала ремонта.</p>
+      </div>
+      <div class="cfg">
+        <div id="cfg-stage" class="cfg-stage">
+          <p class="cfg-note">3D-сцена показывается, когда сайт открыт в обычном браузере.</p>
+          <p class="cfg-hint">Потяните, чтобы осмотреть комнату</p>
+        </div>
+        <div class="cfg-panel glass">
+          <fieldset class="cfg-group" data-group="wall">
+            <legend>Стены и обои</legend>
+            <button type="button" data-mat="lime" aria-pressed="false"><i style="--c:#e4d6c1"></i>Известь</button>
+            <button type="button" data-mat="cocoa" aria-pressed="true"><i style="--c:#4a3022"></i>Какао</button>
+            <button type="button" data-mat="sage" aria-pressed="false"><i style="--c:#8c9376"></i>Шалфей</button>
+            <button type="button" data-mat="terra" aria-pressed="false"><i style="--c:#a8603f"></i>Терракота</button>
+            <button type="button" data-mat="stripe" aria-pressed="false"><i style="--c:repeating-linear-gradient(90deg,#d6c5a6 0 6px,#eadfcc 6px 10px)"></i>Полоса</button>
+            <button type="button" data-mat="damask" aria-pressed="false"><i style="--c:radial-gradient(circle at 50% 50%,#d6aa6e 0 2px,transparent 3px),#43202b"></i>Дамаск</button>
+            <button type="button" data-mat="slats" aria-pressed="false"><i style="--c:repeating-linear-gradient(90deg,#70482c 0 5px,#150b05 5px 6px)"></i>Рейки</button>
+          </fieldset>
+          <fieldset class="cfg-group" data-group="sofa">
+            <legend>Диван</legend>
+            <button type="button" data-mat="milk" aria-pressed="true"><i style="--c:#e6dac6"></i>Молочный</button>
+            <button type="button" data-mat="choc" aria-pressed="false"><i style="--c:#5b3b2b"></i>Шоколад</button>
+            <button type="button" data-mat="sage" aria-pressed="false"><i style="--c:#8a917a"></i>Шалфей</button>
+            <button type="button" data-mat="terra" aria-pressed="false"><i style="--c:#b0643f"></i>Терракота</button>
+            <button type="button" data-mat="graphite" aria-pressed="false"><i style="--c:#4a4a4c"></i>Графит</button>
+            <button type="button" data-mat="cognac" aria-pressed="false"><i style="--c:#8a4a24"></i>Кожа коньяк</button>
+          </fieldset>
+          <fieldset class="cfg-group" data-group="table">
+            <legend>Столик</legend>
+            <button type="button" data-mat="travertine" aria-pressed="false"><i style="--c:#d9c9ad"></i>Травертин</button>
+            <button type="button" data-mat="walnut" aria-pressed="true"><i style="--c:#5a3520"></i>Орех</button>
+            <button type="button" data-mat="brass" aria-pressed="false"><i style="--c:#c9a06a"></i>Латунь</button>
+            <button type="button" data-mat="black" aria-pressed="false"><i style="--c:#1f1d1c"></i>Чёрный мрамор</button>
+            <button type="button" data-mat="white" aria-pressed="false"><i style="--c:#ece8e1"></i>Белый мрамор</button>
+          </fieldset>
+          <fieldset class="cfg-group" data-group="floor">
+            <legend>Пол</legend>
+            <button type="button" data-mat="walnut" aria-pressed="false"><i style="--c:#5a3520"></i>Орех</button>
+            <button type="button" data-mat="travertine" aria-pressed="true"><i style="--c:#d9c9ad"></i>Травертин</button>
+            <button type="button" data-mat="herring" aria-pressed="false"><i style="--c:#805232"></i>Ёлочка</button>
+            <button type="button" data-mat="oak" aria-pressed="false"><i style="--c:#34221a"></i>Тёмный дуб</button>
+            <button type="button" data-mat="concrete" aria-pressed="false"><i style="--c:#9a948b"></i>Бетон</button>
+          </fieldset>
+          <fieldset class="cfg-group" data-group="rug">
+            <legend>Ковёр</legend>
+            <button type="button" data-mat="sand" aria-pressed="true"><i style="--c:#cdbda4"></i>Песок</button>
+            <button type="button" data-mat="choc" aria-pressed="false"><i style="--c:#5a3d2e"></i>Шоколад</button>
+            <button type="button" data-mat="sage" aria-pressed="false"><i style="--c:#8f977c"></i>Шалфей</button>
+            <button type="button" data-mat="terra" aria-pressed="false"><i style="--c:#b3694a"></i>Терракота</button>
+            <button type="button" data-mat="graphite" aria-pressed="false"><i style="--c:#55565a"></i>Графит</button>
+          </fieldset>
+          <fieldset class="cfg-group" data-group="light">
+            <legend>Свет</legend>
+            <button type="button" data-mat="evening" aria-pressed="true"><i style="--c:#ffc77a"></i>Вечер</button>
+            <button type="button" data-mat="day" aria-pressed="false"><i style="--c:#fff4de"></i>День</button>
+          </fieldset>
+          <a class="btn btn-brass" href="#contact">Обсудить мой интерьер</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- До и после. Фото: images/before.jpg и images/after.jpg (одинаковый ракурс) -->
+    <section id="before-after" class="section">
+      <div class="section-head">
+        <h2>До и после: лоджия</h2>
+        <p>Был холодный балкон, стала комната для чтения. Потяните ползунок.</p>
+      </div>
+      <div class="ba">
+        <div class="ph after" style="--img:url(images/after.jpg)"></div>
+        <div class="ph before" style="--img:url(images/before.jpg)"></div>
+        <span class="tag tag-before">До</span>
+        <span class="tag tag-after">После</span>
+        <div class="handle" aria-hidden="true"></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Сравнение до и после">
+      </div>
+    </section>
+
+    <!-- О студии. Фото: images/about.jpg -->
+    <section id="about" class="section about">
+      <div class="ph portrait" style="--img:url(images/about.jpg)"></div>
+      <div>
+        <h2>Проектирую для жизни, а не для фотографий</h2>
+        <p>Здесь будет короткий рассказ о вас: как вы пришли в дизайн, какой подход используете, что для вас важно в интерьере. Три-четыре предложения достаточно.</p>
+        <p>Слежу за трендами и использую их там, где они делают дом удобнее, а не только красивее.</p>
+      </div>
+    </section>
+
+    <!-- Заявка -->
+    <section id="contact" class="section">
+      <div class="cta">
+        <div class="cta-text">
+          <h2>Расскажите о вашем доме</h2>
+          <p>Оставьте имя и телефон, и мы свяжемся с вами в течение дня.</p>
+        </div>
+        <form id="lead" class="glass" novalidate>
+          <label>Имя<input name="name" type="text" autocomplete="name" required placeholder="Как к вам обращаться"></label>
+          <label>Телефон<input name="phone" type="tel" autocomplete="tel" required pattern="(?:\+|\d|\s|\(|\)|-){10,18}" placeholder="+7 900 000-00-00"></label>
+          <label class="consent">
+            <input name="consent" type="checkbox" required>
+            <span>Даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a>.</span>
+          </label>
+          <p class="policy-note">Как мы используем данные, описано в <a href="privacy.html" target="_blank" rel="noopener">политике конфиденциальности</a>.</p>
+          <button class="btn btn-brass" type="submit" disabled>Отправить заявку</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 Terra Atelier</span>
+    <span class="social"><a href="#">Instagram</a><a href="#">Telegram</a><a href="#">Pinterest</a></span>
+  </footer>
+
+  <script>
+// Вкладки: стили интерьера и комнаты проекта
+document.querySelectorAll('[data-tabs]').forEach((root) => {
+  const tabs = [...root.querySelectorAll('[role="tab"]')];
+  const panels = tabs.map((t) => root.querySelector('#' + t.getAttribute('aria-controls')));
+
+  function select(i) {
+    tabs.forEach((t, j) => {
+      t.setAttribute('aria-selected', String(j === i));
+      t.tabIndex = j === i ? 0 : -1;
+    });
+    panels.forEach((p, j) => { p.hidden = j !== i; });
+  }
+
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(i));
+    t.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const n = (i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+      select(n);
+      tabs[n].focus();
+    });
+  });
+  select(0);
+});
+
+// 3D-наклон карточек за курсором. Только для мыши и без «уменьшения движения» в настройках системы
+if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
+  document.querySelectorAll('.style-panel .ph').forEach((el) => {
+    el.classList.add('tilt');
+    el.addEventListener('pointermove', (e) => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width;
+      const y = (e.clientY - r.top) / r.height;
+      el.classList.add('is-active');
+      el.style.setProperty('--ry', ((x - 0.5) * 9).toFixed(2) + 'deg');
+      el.style.setProperty('--rx', ((0.5 - y) * 9).toFixed(2) + 'deg');
+      el.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+      el.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+    });
+    el.addEventListener('pointerleave', () => {
+      el.classList.remove('is-active');
+      el.style.setProperty('--rx', '0deg');
+      el.style.setProperty('--ry', '0deg');
+    });
+  });
+}
+
+// Ползунок «до и после»
+const ba = document.querySelector('.ba');
+if (ba) {
+  const range = ba.querySelector('input');
+  const setPos = () => ba.style.setProperty('--pos', range.value + '%');
+  range.addEventListener('input', setPos);
+  setPos();
+}
+
+// Форма заявки
+// Чтобы заявки приходили вам, вставьте сюда адрес обработчика (например, Formspree или Telegram-бота).
+const FORM_ENDPOINT = '';
+
+const form = document.getElementById('lead');
+if (form) {
+  const consent = form.querySelector('[name="consent"]');
+  const submit = form.querySelector('button[type="submit"]');
+  const status = form.querySelector('.status');
+
+  // Без отметки согласия отправить нельзя, галочка по умолчанию снята
+  consent.addEventListener('change', () => { submit.disabled = !consent.checked; });
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    if (!FORM_ENDPOINT) {
+      status.textContent = 'Демо-режим: отправка заявок ещё не подключена.';
+      return;
+    }
+    submit.disabled = true;
+    try {
+      const res = await fetch(FORM_ENDPOINT, { method: 'POST', body: new FormData(form) });
+      if (!res.ok) throw new Error(res.status);
+      status.textContent = 'Спасибо! Мы свяжемся с вами в течение дня.';
+      form.reset();
+    } catch {
+      status.textContent = 'Не получилось отправить. Позвоните нам или попробуйте позже.';
+      submit.disabled = !consent.checked;
+    }
+  });
+}
+// Калькулятор стоимости: пересчитывает цены по площади
+(function () {
+  const range = document.getElementById('area');
+  if (!range) return;
+  const out = document.getElementById('area-out');
+  const fmt = new Intl.NumberFormat('ru-RU');
+  function update() {
+    out.textContent = range.value + ' м²';
+    document.querySelectorAll('[data-rate]').forEach((el) => {
+      el.textContent = fmt.format(range.value * Number(el.dataset.rate));
+    });
+  }
+  range.addEventListener('input', update);
+  update();
+})();
+</script>
+  <script src="vendor/three.min.js"></script>
+  <script src="hero-images.js"></script>
+  <script src="hero3d.js"></script>
+  <script src="configurator.js"></script>
+</body>
+</html>
